@@ -1,3 +1,5 @@
+> **Archived.** This repo moved to [RLASAF12/agent-guardrails](https://github.com/RLASAF12/agent-guardrails/tree/main/fixloop) (folder `fixloop/`, full history preserved). Archived 2026-10-04.
+
 # FixLoop ⟳
 
 **Turn AI agent corrections into system prompt rules.**
